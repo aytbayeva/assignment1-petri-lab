@@ -38,3 +38,6 @@ The test program prints each check and a final passed/failed count. The build ou
 - `src/PetriTests.java` — self-contained tests.
 - `docs/classes.png` — class diagram.
 - `docs/screenshots/` — screenshots of the sample run and test results.
+## AI Use
+
+I used ChatGPT to help write and improve this README. It also helped me compare my project with the assignment requirements. I reviewed the suggestions and made the final changes myself. AI was not used to write the Java classes.
