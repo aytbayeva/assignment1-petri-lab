@@ -1,40 +1,40 @@
-# Petri Dish Simulation
+# Petri Lab: Grow Your First Colony
 
-A small Java assignment that models microbes living and reproducing in a petri dish. The simulation demonstrates classes, constructors, encapsulation, arrays, object interaction, and basic validation.
-
-## Features
-
-- Create microbes with a name, species, energy, and size.
-- Feed microbes, apply metabolism, and track whether they are alive.
-- Divide microbes when they have enough energy; daughters start in the next generation.
-- Manage a fixed-capacity dish, advance simulation ticks, remove dead microbes, and view population statistics.
-- Run a standalone test suite covering the main behaviors and boundary cases.
-
-## Project structure
-
-- `src/Microbe.java` — microbe state and behavior.
-- `src/PetriDish.java` — dish storage, simulation ticks, and reports.
-- `src/Main.java` — sample simulation.
-- `src/PetriTests.java` — self-contained tests.
-- `docs/classes.png` — class diagram.
+This Java program simulates microbes living in a fixed-capacity petri dish. Microbes consume energy through metabolism, can eat, divide into a next-generation daughter, and die when their energy reaches zero. The dish advances the simulation in ticks and reports its population, strongest living microbe, and average energy.
 
 ## Requirements
 
-Java Development Kit (JDK) 11 or newer.
+Java 17 or newer.
 
 ## Compile and run
 
 From the project root:
 
 ```bash
-javac src/*.java
-java -cp src Main
+javac -d out src/*.java
+java -cp out Main
+java -cp out PetriTests
 ```
 
-Run the tests:
+The test program prints each check and a final passed/failed count. The build output goes into `out/`, which is ignored by Git.
 
-```bash
-java -cp src PetriTests
-```
+## Screenshots
 
-The test program prints a pass/fail summary and exits with a non-zero status if a check fails.
+### Main simulation
+
+![Main simulation output](docs/screenshots/main-1.png)
+![Main simulation output, continued](docs/screenshots/main-2.png)
+![Final simulation report](docs/screenshots/main-end.png)
+
+### All tests passing
+
+![PetriTests output showing all checks passing](docs/screenshots/tests.png)
+
+## Project structure
+
+- `src/Microbe.java` — microbe state and behavior.
+- `src/PetriDish.java` — dish storage, simulation ticks, and reports.
+- `src/Main.java` — sample simulation with five microbes from two species.
+- `src/PetriTests.java` — self-contained tests.
+- `docs/classes.png` — class diagram.
+- `docs/screenshots/` — screenshots of the sample run and test results.
